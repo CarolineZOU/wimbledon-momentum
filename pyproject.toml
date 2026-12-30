@@ -1,0 +1,15 @@
+[project]
+name = "wimbledon-momentum"
+version = "0.1.0"
+description = "Does winning a point help you win the next one? A serve-adjusted test on 31 Wimbledon 2023 matches"
+requires-python = ">=3.10"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
