@@ -1,0 +1,16 @@
+{
+  "matches": 31,
+  "points": 7284,
+  "simulations": 4000,
+  "server_wins_point": 0.6731,
+  "service_games_held": 0.847,
+  "boost_per_100_points": {
+    "estimate": 0.94,
+    "low": -0.19,
+    "high": 2.07
+  },
+  "final_swing": {
+    "observed": 0.708,
+    "share_of_simulations_as_large": 0.158
+  }
+}
